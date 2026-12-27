@@ -1,6 +1,6 @@
 {
   "name": "omnivisu",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Official zero-dependency JavaScript SDK, CLI, and stdio MCP server for OmniVisu — inspect 96 AI video/image/music/voice models, estimate credits, verify API keys, and launch OmniVisu Studio.",
   "type": "module",
   "main": "src/index.js",
