@@ -1,0 +1,57 @@
+{
+  "name": "omnivisu",
+  "version": "0.1.0",
+  "description": "Official zero-dependency JavaScript SDK, CLI, and stdio MCP server for OmniVisu — inspect 96 AI video/image/music/voice models, estimate credits, verify API keys, and launch OmniVisu Studio.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./mcp": "./src/mcp.js"
+  },
+  "bin": {
+    "omnivisu": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://omnivisu.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Captain-Joeyy/omnivisu-cli.git"
+  },
+  "bugs": {
+    "url": "https://omnivisu.com/contact"
+  },
+  "keywords": [
+    "omnivisu",
+    "ai-video-generator",
+    "ai-animation-generator",
+    "ai-photo-editor",
+    "ai-image-upscaler",
+    "video-background-remover",
+    "kling-4-5",
+    "seedance-2-6",
+    "ai-image-generator",
+    "text-to-video",
+    "image-to-video",
+    "ai-music-generator",
+    "api",
+    "sdk",
+    "cli",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "mcp": "node bin/cli.js mcp",
+    "test": "node --test test/cli.test.js"
+  }
+}
